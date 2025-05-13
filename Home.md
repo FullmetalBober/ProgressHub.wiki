@@ -1,6 +1,6 @@
 <h1><strong><em>qqweqwe</em></strong></h1>
 
-- [ ] asd
+- [x] asd
 - [ ] asd
 - [x] asd
 - [ ] asdsada
