@@ -1,1 +1,6 @@
-<h1><strong><em>qqweqwe</em></strong></h1><ul data-type="taskList"><li data-checked="false" data-type="taskItem"><label><input type="checkbox"><span></span></label><div><p>asd</p></div></li><li data-checked="false" data-type="taskItem"><label><input type="checkbox"><span></span></label><div><p>asd</p></div></li><li data-checked="true" data-type="taskItem"><label><input type="checkbox" checked="checked"><span></span></label><div><p>asd</p></div></li><li data-checked="false" data-type="taskItem"><label><input type="checkbox"><span></span></label><div><p>asdsada</p></div></li><li data-checked="true" data-type="taskItem"><label><input type="checkbox" checked="checked"><span></span></label><div><p>asd</p></div></li><li data-checked="false" data-type="taskItem"><label><input type="checkbox"><span></span></label><div><p></p></div></li></ul><p></p>
+<h1><strong><em>qqweqwe</em></strong></h1>- [ ] asd
+- [ ] asd
+- [x] asd
+- [ ] asdsada
+- [x] asd
+- [ ] <p></p>
