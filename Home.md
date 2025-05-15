@@ -1,1 +1,1 @@
-<h1>12323</h1><p>qweqwewe</p><h1>zxc</h1><p></p>
+<figure data-type="blockquoteFigure"><div><blockquote><p style="text-align: left">wqeqweqwe</p></blockquote><figcaption></figcaption></div></figure><p></p>
