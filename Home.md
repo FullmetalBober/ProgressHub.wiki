@@ -1,1 +1,1 @@
-<figure data-type="blockquoteFigure"><div><blockquote><p style="text-align: left">wqeqweqwe</p></blockquote><figcaption>qwe</figcaption></div></figure><p></p>
+<p></p>
