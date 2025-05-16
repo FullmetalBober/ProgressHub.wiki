@@ -8,4 +8,4 @@
           project_dir: './android',
           task: 'assemble',
           build_type: 'DevelopmentRelease'
-        )    </code></pre><ul><li><p>asd</p></li><li><p>asd</p></li><li><p>as</p></li><li><p>das</p></li><li><p>d</p></li><li><p>asdsadas</p></li><li><p></p></li></ul><p></p>
+        )    </code></pre><ul><li><p>asd</p></li><li><p>asd</p></li><li><p>as</p></li><li><p>das</p></li><li><p>d</p></li><li><p>asdsada</p></li></ul><p></p>
