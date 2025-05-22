@@ -1,1 +1,1 @@
-<pre><code>asdasdasd</code></pre><h1 style="text-align: right"><span style="color: #f00404">qweqeqeqe</span></h1><p></p>
+<pre><code>asdasdasd</code></pre><h1 style="text-align: right"><span style="font-family: Courier New; color: #f00404">qweqeqeqe</span></h1><p></p>
