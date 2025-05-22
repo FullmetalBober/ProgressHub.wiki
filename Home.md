@@ -1,1 +1,1 @@
-<pre><code>asdasdasd</code></pre><p></p>
+<pre><code>asdasdasd</code></pre><p style="text-align: center">qweqeqeqe</p>
