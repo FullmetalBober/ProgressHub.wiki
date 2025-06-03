@@ -1,1 +1,1 @@
-<pre><code>* [Home](https://github.com/FullmetalBober/ProgressHub/wiki/%D0%9F%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%8C%D0%BE-%D1%81%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B0)</code></pre><p></p>
+<p><a target="" rel="noopener noreferrer nofollow" class="link" href="https://github.com/FullmetalBober/ProgressHub/wiki/%D0%9F%D0%BE%D0%BF%D0%B5%D1%80%D0%B5%D0%B4%D0%BD%D1%8C%D0%BE-%D1%81%D1%82%D0%B2%D0%BE%D1%80%D0%B5%D0%BD%D0%B0">Home</a></p><p></p>
